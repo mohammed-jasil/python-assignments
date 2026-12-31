@@ -9,7 +9,7 @@ Jupyter notebooks for Python data analysis and practice assignments.
 - `python 4.ipynb` – Python assignment 4
 - `python 5.ipynb` – Python assignment 5
 - `python 6.ipynb` – Python assignment 6
-- `social media engagement 7analy...` – Social media engagement analysis notebook
+- `social media engagement 7analy...` – Social_media_engagement_analysis_notebook
 
 ## Tools
 - Python, Pandas, Jupyter Notebook / Google Colab
